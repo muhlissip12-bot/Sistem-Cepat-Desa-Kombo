@@ -29,7 +29,7 @@ jobs:
 
       - name: Ekstrak proyek
         run: |
-          unzip -o SistemCepatDesaKombo-AndroidStudio.zip -d .
+          unzip -o SistemCepatDesaKombo-Android-FIX.zip -d .
 
       - name: Bangun APK
         working-directory: SistemCepatDesaKombo
